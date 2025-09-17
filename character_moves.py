@@ -34,3 +34,23 @@ while True:
         grass.draw_now(400, 30)
         character.draw_now(i, 90)
         delay(0.01)
+    for i in range (0, 350, 2):
+        clear_canvas_now()
+        grass.draw_now(400, 30)
+        character.draw_now(i+400,90)
+        delay(0.01)
+    for i in range (0, 350, 2):
+        clear_canvas_now()
+        grass.draw_now(400, 30)
+        character.draw_now(750-i,90+i)
+        delay(0.01)
+    for i in range (0, 350, 2):
+        clear_canvas_now()
+        grass.draw_now(400, 30)
+        character.draw_now(400-i,440-i)
+        delay(0.01)
+    for i in range (0, 350, 2):
+        clear_canvas_now()
+        grass.draw_now(400, 30)
+        character.draw_now(50+i,90)
+        delay(0.01)

@@ -54,3 +54,8 @@ while True:
         grass.draw_now(400, 30)
         character.draw_now(50+i,90)
         delay(0.01)
+    for i in range(300, 100, -1):
+        clear_canvas_now()
+        grass.draw_now(400, 30)
+        character.draw_now(math.sin(i*math.pi/100)*230+400, math.cos(i*math.pi/100)*230+320)
+        delay(0.01)
